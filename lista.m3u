@@ -48,6 +48,8 @@ http://146.19.49.197:81/live/loco_hi/index.m3u8
 http://146.19.49.197:81/live/loco_low/index.m3u8
 #EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="https://i.ibb.co/RDPMGmb/logo-Locomotion.png" group-title="JOVENES Y ADULTOS",Locomotion (Adaptable)
 http://146.19.49.197:81/live/loco.m3u8
+#EXTINF:-1 tvg-name="Locomotion Otra Vez" tvg-id="LocomotionOtraVez" tvg-logo="https://i.ibb.co/GQ9Wncqf/Locomotion-Otra-Vez.png" group-title="JOVENES Y ADULTOS",Locomotion Otra Vez
+https://183.giatvcdn.com/ssh101/ssh101/loco2001/playlist.m3u8
 #EXTINF:-1 tvg-name="Toonami TV" tvg-id="ToonamiTV" tvg-logo="https://i.ibb.co/KqN6PK6/Logo-Toonami.png" group-title="JOVENES Y ADULTOS",Toonami TV HD
 https://183.giatvcdn.com/giatv/giatv-ToonamiTV/ToonamiTV/playlist.m3u8
 #EXTINF:-1 tvg-name="Zyoon Tv" tvg-id="Zyoon Tv" tvg-logo="https://i.ibb.co/zWhrb4q9/Logo-Zyoontv.jpg" group-title="JOVENES Y ADULTOS",Zyoon Tv HD
@@ -153,7 +155,7 @@ https://183.giatvcdn.com/giatv/giatv-fooxkids/fooxkids/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/R4Tyn69H/Logo-Cartoon-Clasico.png" group-title="Familiares",Cartoon Clasico LAT HD
 https://183.giatvcdn.com/ssh101/ssh101/cartoonclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal Familia HD" tvg-logo="https://i.ibb.co/TMtTvBvY/Canal-Familia.jpg" group-title="Familiares",Canal Familia HD
-https://vs20.live.opencaster.com/canalfamiliahdven_0198fc6f/index.m3u8
+https://play.video.primcast.com/server-e5ue2h/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal LMS" tvg-name="Canal LMS" tvg-logo="https://i.ibb.co/27QWJ0V/logo-Canal-LMS.png" group-title="Familiares",Canal LMS HD
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/8z827yd/Logo-Retrotoons.jpg" group-title="Familiares",Retrotoons HD
@@ -358,10 +360,10 @@ https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/
 https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/MDn5f3F/Logo-Grjngo.jpg" group-title="SPAIN",Grjngo HD
 https://86ebcafef90e449fbb9439c196e7d149.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-es_GrjngoPeliculasDelOeste-1/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/svmK1mk/logo-Squirrell.png" group-title="SPAIN",Squirrel HD
-http://92.176.119.180:2095/play/a1ey
-#EXTINF:-1 tvg-id="" group-title="SPAIN",Star TVE HD
-http://72.1.184.5:8089/play/a05n
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/NnNfy35r/Squirrel.png" group-title="SPAIN",Squirrel HD
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/d4rRZHGX/Squirrel-Dos.png" group-title="SPAIN",Squirrel Dos HD
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/99xVwy9/logo-Distrito-TV.png" group-title="SPAIN",Distrito TV HD
 https://live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/9bqNXJZ/logo-Interalmeria-TV.png" group-title="SPAIN",interalmeria tv HD
@@ -670,6 +672,8 @@ http://138.59.227.20:8000/play/a0fq
 https://s.emisoras.tv:8081/tvcopan/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="LATINOAMERICA",Rselva TV HD
 https://live.obslivestream.com/selvatv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/XNxGttT/Bom-Cine.png" group-title="Cine",Bom Cine TV HD
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="DEPORTES",Teledeporte HD (geobloqueo)
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main_dvr_720.m3u8
 #EXTINF:-1 tvg-id="" group-title="DEPORTES",Teledeporte HD (opcion 2)
@@ -738,6 +742,18 @@ https://amg01024-olympusat-flash-ono-ad-3q.amagi.tv/playlist/amg01024-olympusat-
 https://5fd5567570c0e.streamlock.net/theretrochannel/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/n8A3PYa.png" group-title="MUSICAS",Radio 4 TV You HD
 https://streamsrv2.nets-sr.com:19360/4youtv/passthru.m3u8
+#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Reggaeton HD
+http://181.78.12.119:16123/play/ch53
+#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Romántica HD
+http://181.78.12.119:16123/play/ch54
+#EXTINF:-1 tvg-id="" group-title="MUSICAS", Rumba HD
+https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Salsa HD
+http://181.78.12.119:16123/play/ch55
+#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Popular HD
+http://181.78.12.119:16123/play/ch56
+#EXTINF:-1 tvg-id="" group-title="MUSICAS", Total Music 2000's 
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/GTtBB3Y/Logo-Manaclar-TV.png" group-title="MUSICAS",Manaclar TV HD
 https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Z18pQGY/Logo-Retro-Plus-TV-1.png" group-title="MUSICAS",Retro Plus TV 1 HD
@@ -1004,18 +1020,6 @@ http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 http://45.166.93.156:9999/play/a0ju
 #EXTINF:-1 tvg-id="" group-title="Cine", Multipremier HD
 http://168.196.127.137:6001/play/a08n
-#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Reggaeton HD
-http://181.78.12.119:16123/play/ch53
-#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Romántica HD
-http://181.78.12.119:16123/play/ch54
-#EXTINF:-1 tvg-id="" group-title="MUSICAS", Rumba HD
-https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Salsa HD
-http://181.78.12.119:16123/play/ch55
-#EXTINF:-1 tvg-id="" group-title="MUSICAS", Mi Música Popular HD
-http://181.78.12.119:16123/play/ch56
-#EXTINF:-1 tvg-id="" group-title="MUSICAS", Total Music 2000's 
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="LATINOAMERICA", Dodo 
 https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="" group-title="Cine", Mega Extreno HD
@@ -1036,7 +1040,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh_720.m3u8
 #EXTINF:-1 tvg-id="" group-title="LATINOAMERICA", Warner TV Colombia HD
 http://38.134.250.110:8000/play/a029
-#EXTINF:-1 tvg-id="" group-title="Familiares", Bombi tv Chile
+#EXTINF:-1 tvg-id="" group-title="LATINOAMERICA", Bombi tv Chile
 https://tv.arkeo.cl:1936/bombitv/bombitv/chunklist_w1935118122.m3u8
 #EXTINF:-1 tvg-id="" group-title="Comedia", VIX JAJAJA HD
 https://aka-live1050.delivery.roku.com/e9b4484d-1030-4cf7-9a19-6de8b2a5e096/t2-origin/out/v1/live.m3u8
