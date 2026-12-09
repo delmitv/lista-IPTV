@@ -140,6 +140,8 @@ https://183.giatvcdn.com/ssh101/ssh101/variedtvonline/playlist.m3u8
 http://38.87.224.20:2220/play/a020 
 #EXTINF:-1 tvg-id="" group-title="Anime", ZTV HD
 http://38.87.224.20:2220/play/a01z
+#EXTINF:-1 tvg-id="" group-title="Anime",Anima Kids HD Peru
+https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8
 #EXTINF:-1 tvg-id="CNCity" tvg-name="CN City" tvg-logo="https://i.ibb.co/MMcb5Fg/Logo-CN-CITY.png" group-title="Familiares",CN City HD
 https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/N1NNgs5/Logo-Dreiko-TV.png" group-title="Familiares",Dreiko TV HD
