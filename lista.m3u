@@ -25,7 +25,7 @@ https://183.giatvcdn.com/ssh101/ssh101/wowchannelsd/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/mCLdn5MR/Logo-Wow-Documentary.png" group-title="JOVENES Y ADULTOS",Wow Documentary HD
 https://183.giatvcdn.com/ssh101/ssh101/wowdocumentary/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/B23R0Tq9/Jetix.jpg" group-title="JOVENES Y ADULTOS",Jetix HD
-https://app.viloud.tv/hls/channel/14f9517f36166600c79487cef1ab4d0b.m3u8
+https://app.viloud.tv/hls/channel/bb9a97feec50f7a1b3e1473d38f5fc59.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kVwjftxz/logojetix.png" group-title="JOVENES Y ADULTOS",My Jetix Retro HD
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gLsvbNM5/Fox-Kids.png" group-title="JOVENES Y ADULTOS",Fox Kids HD Latino
@@ -52,10 +52,6 @@ http://146.19.49.197:81/live/loco_low/index.m3u8
 http://146.19.49.197:81/live/loco.m3u8
 #EXTINF:-1 tvg-name="Locomotion Otra Vez" tvg-id="LocomotionOtraVez" tvg-logo="https://i.ibb.co/GQ9Wncqf/Locomotion-Otra-Vez.png" group-title="JOVENES Y ADULTOS",Locomotion Otra Vez
 https://183.giatvcdn.com/ssh101/ssh101/loco2001/playlist.m3u8
-#EXTINF:-1 tvg-id="Locomotion 90" tvg-name="Locomotion 90" tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg" group-title="JOVENES Y ADULTOS",Locomotion 90
-https://serenotv.com/canal-locomotion-90.m3u8?t=1797896419.oOlAYaF9udONw3BsfSGhrt
-#EXTINF:-1 tvg-id="Locomotion2" tvg-name="Locomotion 2" tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg" group-title="JOVENES Y ADULTOS",Locomotion 2
-https://serenotv.com/canal-locomotion.m3u8?t=1797895690.vhDFbzO5hZ7D1mE6LadoKr
 #EXTINF:-1 tvg-name="Toonami Aftermath East" tvg-id="Toonami Aftermath East" tvg-logo="https://imgur.com/8M9OgHV.png" group-title="JOVENES Y ADULTOS",Toonami Aftermath East HD
 http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 #EXTINF:-1 tvg-name="Zyoon Tv" tvg-id="Zyoon Tv" tvg-logo="https://i.ibb.co/zWhrb4q9/Logo-Zyoontv.jpg" group-title="JOVENES Y ADULTOS",Zyoon Tv HD
